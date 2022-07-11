@@ -456,6 +456,8 @@ De notar que ‘y’ está na casa 14, logo a 10 casas da casa mãe, se o valor 
 
 O código deverá ser submetido na plataforma PANDORA [(2)](#ref2) até às **23:59 do dia 24 de Julho de 2022** no *contest* **LP12022PR**.
 
+* Atenção, alunos que estão a fazer o projecto de recurso, têm que se inscrever na componente **teórica**.
+* Para evitar coimas, a inscrição tem de ser feita antes da data do exame teórico de recurso, ou seja, antes do dia 16/07/2022.
 
 
 ## 7. Peso na avaliação
